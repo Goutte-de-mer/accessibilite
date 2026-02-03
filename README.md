@@ -91,7 +91,7 @@ L’accent a été mis sur :
 
 ---
 
-## Tester l’accessibilité : clavier et lecteur d’écran
+## Tester l’accessibilité
 
 Ce qui a été mis en place dans le projet pour que les tests au clavier et au lecteur d’écran soient possibles et pertinents.
 
