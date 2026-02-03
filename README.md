@@ -83,6 +83,28 @@ L’accent a été mis sur :
 - **Utilisation de `Link` (ou équivalent) pour les liens**
   - Remplacement des éléments non adaptés par de vraies balises de lien (`a` / `Link`).
 
+- **Modale accessible**
+  - Rôle `dialog` et `aria-modal="true"` pour que les lecteurs d’écran annoncent correctement la fenêtre modale.
+  - Focus trap : le focus reste à l’intérieur de la modale au clavier (Tab / Shift+Tab fait boucler entre les éléments focusables).
+  - Fermeture avec la touche Échap.
+  - Retour du focus sur l’élément qui a ouvert la modale à la fermeture.
+
+---
+
+## Tester l’accessibilité : clavier et lecteur d’écran
+
+Ce qui a été mis en place dans le projet pour que les tests au clavier et au lecteur d’écran soient possibles et pertinents.
+
+### Pour le test clavier
+
+- Tous les éléments interactifs sont des `button` ou des liens, focusables avec **Tab** / **Shift+Tab**, activables avec **Entrée** ou 
+- États de focus visibles sur les éléments interactifs
+- Dans la modale : navigation complète au clavier (**Tab** / **Shift+Tab** fait boucler le focus à l’intérieur)
+- Fermeture de la modale avec **Échap**
+- Retour du focus sur le bouton d’ouverture à la fermeture de la modale
+- Formulaires : champs dans des `<form>` avec `<label>`, parcours Tab cohérent, soumission au clavier
+
+
 ---
 
 ## Critères WCAG visés / respectés
